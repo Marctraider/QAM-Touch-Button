@@ -4,7 +4,7 @@ A small Decky Loader plugin that adds a touchscreen shortcut for opening Steam's
 
 ## Why this exists
 
-The **AYANEO Pocket Go 2 (Go 2)** can be used without an attached controller. When using it this way, Steam Gaming Mode is navigated by touch, but there is no convenient touchscreen button for opening the Quick Access Menu. The usual controller shortcut is unavailable, leaving an important Steam function awkward to reach.
+The **Lenovo Legion Go 2** can be used without an attached controller. When using it this way, Steam Gaming Mode is navigated by touch, but there is no convenient touchscreen button for opening the Quick Access Menu. The usual controller shortcut is unavailable, leaving an important Steam function awkward to reach.
 
 QAM Touch Button solves this by adding a small, touch-friendly three-dot button to Steam Gaming Mode. Tap it to open Steam's real QAM. The plugin does not recreate the menu.
 
