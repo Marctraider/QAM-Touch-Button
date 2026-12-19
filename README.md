@@ -10,9 +10,9 @@ QAM Touch Button solves this by adding a small, touch-friendly three-dot button 
 
 ## Features
 
-- Adds a square 36×36px three-dot touchscreen button below the Steam account avatar.
+- Adds a 36×36px three-dot touchscreen button with perfectly square corners below the Steam account avatar.
 - Shows the button only while the account avatar is detected. It stays hidden on startup screens and whenever the avatar is not visible.
-- Uses Steam-matched typography and a dark square background with subtly rounded corners, matching Steam Game Mode controls.
+- Uses Steam-matched typography and a dark square background with sharp, unrounded corners, matching Steam Game Mode controls.
 - Opens Steam's native Quick Access Menu.
 - Repositions the button with the account avatar as the Steam header changes.
 - Removes its injected UI and listeners when the plugin is unloaded.
@@ -24,7 +24,7 @@ No external controller, controller remapping, swipe gesture, Python backend, or 
 1. Install Decky Loader.
 2. Open Decky settings and enable Developer Mode if needed.
 3. Choose **Install Plugin from ZIP**.
-4. Select `qam-touch-button-v0.1.5.zip`.
+4. Select `qam-touch-button-v0.1.6.zip`.
 5. Return to Steam Gaming Mode. When the account avatar is visible, the three-dot button appears directly below it.
 
 ## How it works
