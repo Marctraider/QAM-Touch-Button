@@ -6,13 +6,15 @@ A small Decky Loader plugin that adds a touchscreen shortcut for opening Steam's
 
 The **Lenovo Legion Go 2** can be used without an attached controller. When using it this way, Steam Gaming Mode is navigated by touch, but there is no convenient touchscreen button for opening the Quick Access Menu. The usual controller shortcut is unavailable, leaving an important Steam function awkward to reach.
 
-QAM Touch Button solves this by adding a small, touch-friendly three-dot button to Steam Gaming Mode. Tap it to open Steam's real QAM. The plugin does not recreate the menu.
+QAM Touch Button adds a square gear button to Steam Gaming Mode. Its gear symbol matches the Quick Settings tab in Steam’s Quick Access Menu. Tap it to open Steam's native QAM. The plugin does not recreate the menu.
 
 ## Features
 
-- Adds a 36×36px three-dot touchscreen button with perfectly square corners below the Steam account avatar.
+- Adds a 36×36px square gear-icon touchscreen button with sharp, unrounded corners below the Steam account avatar.
+- Uses the same gear symbol for the Decky plugin-list icon and the touchscreen button.
 - Shows the button only while the account avatar is detected. It stays hidden on startup screens and whenever the avatar is not visible.
-- Uses Steam-matched typography and a dark square background with sharp, unrounded corners, matching Steam Game Mode controls.
+- Uses Steam-matched typography and a flat, slightly transparent dark background. Version 0.1.9 makes the background slightly lighter without changing its transparency. No border, outline, blur, or drop shadow.
+- Displays as **QAM Touch Button** in the installed Decky plugin list.
 - Opens Steam's native Quick Access Menu.
 - Repositions the button with the account avatar as the Steam header changes.
 - Removes its injected UI and listeners when the plugin is unloaded.
@@ -24,8 +26,8 @@ No external controller, controller remapping, swipe gesture, Python backend, or 
 1. Install Decky Loader.
 2. Open Decky settings and enable Developer Mode if needed.
 3. Choose **Install Plugin from ZIP**.
-4. Select `qam-touch-button-v0.1.6.zip`.
-5. Return to Steam Gaming Mode. When the account avatar is visible, the three-dot button appears directly below it.
+4. Select `qam-touch-button-v0.1.9.zip`.
+5. Return to Steam Gaming Mode. When the account avatar is visible, the square gear button appears directly below it.
 
 ## How it works
 
