@@ -1,5 +1,5 @@
 {
-  "name": "qam-touch-button",
+  "name": "QAM Touch Button",
   "author": "Marctraider",
   "flags": [],
   "api_version": 1,
@@ -9,6 +9,6 @@
       "touchscreen",
       "qam"
     ],
-    "description": "Adds a touchscreen three-dot shortcut to open Steam Quick Access Menu on the Lenovo Legion Go 2."
+    "description": "Adds a square gear-icon touchscreen shortcut to open Steam Quick Access Menu on the Lenovo Legion Go 2."
   }
 }
