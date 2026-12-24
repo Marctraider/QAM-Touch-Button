@@ -9,6 +9,6 @@
       "touchscreen",
       "qam"
     ],
-    "description": "Adds a square gear-icon touchscreen shortcut to open Steam Quick Access Menu on the Lenovo Legion Go 2."
+    "description": "Adds a square gear-icon touchscreen shortcut to open Steam Quick Access Menu on the Lenovo Legion Go 2, with startup animation gating and resilient click handling."
   }
 }
